@@ -13,7 +13,7 @@ API integration with Django backend
 
 📦 Setup Instructions
 1. Clone the repository
-git clone https://github.com/yourusername/task-analyzer.git
+git clone https://github.com/abdulwahab458/task-analyzer.git
 cd task-analyzer
 
 2. Backend Setup (Django + DRF)
