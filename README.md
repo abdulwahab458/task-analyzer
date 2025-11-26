@@ -141,3 +141,23 @@ UI / Display + Styling	1 hour
 Testing + Debugging JSON issues	45 minutes
 README + Documentation	45 minutes
 Total	~9 hours
+
+
+🎁 Bonus Challenges Completed
+
+✔ Added customizable strategie
+✔ Implemented a dependency-based scoring component
+✔ JSON bulk import for tasks
+✔ Detailed reasoning/explanation for each ranked task
+✔ Score-based visual classification (high, medium, low)
+
+🚀 Future Improvements
+
+Add user accounts with saved task lists
+Add Gantt chart or task timeline visualization
+Improve dependency analysis with graph algorithms (DAG validation)
+Add drag-and-drop task ordering
+Add ability to export results as PDF/CSV
+Add machine learning to automatically predict importance or effort
+Add dark mode + polished UI components
+Support task collaboration (multiple users)
