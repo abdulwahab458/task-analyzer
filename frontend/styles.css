@@ -1,0 +1,111 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.section {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* FORM INPUTS */
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+button {
+    cursor: pointer;
+    background: #3498db;
+    color: white;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d6fa5;
+}
+
+.primary-btn {
+    background: #27ae60;
+}
+
+.primary-btn:hover {
+    background: #1e8c4d;
+}
+
+/* RESULTS */
+.task-card {
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    color: white;
+}
+
+.score-high {
+    background: #27ae60; /* green */
+}
+
+.score-medium {
+    background: #f39c12; /* orange */
+}
+
+.score-low {
+    background: #e74c3c; /* red */
+}
+
+/* TASK INFO */
+.task-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.task-meta {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.explanation {
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+
+    input, textarea, button {
+        font-size: 14px;
+    }
+}
